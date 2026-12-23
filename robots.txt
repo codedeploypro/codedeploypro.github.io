@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://codedeploypro.github.io/md-robin-mia/sitemap.xml
